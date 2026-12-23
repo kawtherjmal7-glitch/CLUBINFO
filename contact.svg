@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="24" fill="url(#bg8)"/>
+  <circle cx="500" cy="85" r="40" fill="#ffffff" opacity="0.45"/>
+  <!-- Envelope -->
+  <rect x="145" y="92" width="310" height="184" rx="20" fill="#ffffff" stroke="#c084fc" stroke-width="6"/>
+  <path d="M150 100 L300 202 L450 100" fill="none" stroke="#f472b6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cute heart stamp -->
+  <circle cx="300" cy="196" r="24" fill="#ec4899"/>
+  <path d="M300 208 C300 208 286 198 286 190 A7 7 0 0 1 300 188 A7 7 0 0 1 314 190 C314 198 300 208 300 208 Z" fill="#ffffff"/>
+  <rect x="195" y="298" width="210" height="36" rx="18" fill="#ffffff" opacity="0.92"/>
+  <text x="300" y="322" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#db2777" text-anchor="middle">Contactez-nous</text>
+</svg>

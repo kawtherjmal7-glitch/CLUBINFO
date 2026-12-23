@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Club Informatique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="iframe-page">
+    <div class="page-layout">
+        <div class="page-main">
+            <h2>Formulaire d'Inscription</h2>
+            <p>Remplissez ce formulaire pour devenir membre du Club Informatique.</p>
+            <form action="#" method="post">
+                <div>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+                <div>
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                </div>
+                <div>
+                    <label for="naissance">Date de naissance :</label>
+                    <input type="date" id="naissance" name="naissance" required>
+                </div>
+                <div>
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+                </div>
+                <div>
+                    <label>Genre :</label>
+                    <div class="inline-group">
+                        <label><input type="radio" name="genre" value="Homme" required> Homme</label>
+                        <label><input type="radio" name="genre" value="Femme"> Femme</label>
+                    </div>
+                </div>
+                <div>
+                    <label for="password">Mot de passe (min. 8 caractères) :</label>
+                    <input type="password" id="password" name="password" minlength="6" placeholder="••••••" required>
+                </div>
+                <div>
+                    <label for="niveau">Niveau scolaire :</label>
+                    <select id="niveau" name="niveau" required>
+                        <option value="">-- Choisir un niveau --</option>
+                        <option value="1ere">1ère Année</option>
+                        <option value="2eme">2ème Année</option>
+                        <option value="3eme">3ème Année</option>
+                        <option value="4eme">4ème Année (Bac)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="activite">Activité préférée :</label>
+                    <select id="activite" name="activite" required>
+                        <option value="">-- Choisir une activité --</option>
+                        <option value="programmation">Programmation</option>
+                        <option value="web">Développement Web</option>
+                        <option value="ia">Intelligence Artificielle</option>
+                        <option value="robotique">Robotique</option>
+                        <option value="cybersecurite">Cybersécurité</option>
+                    </select>
+                </div>
+                <button type="submit">S'inscrire</button>
+            </form>
+        </div>
+        <aside>
+            <h3>Rejoignez-nous</h3>
+            <img src="images/inscription.svg" alt="Inscription">
+            <p>L'inscription est gratuite pour tous les élèves du lycée.</p>
+            <ul>
+                <li>Accès à tous les ateliers</li>
+                <li>Encadrement par des profs</li>
+            </ul>
+        </aside>
+    </div>
+</body>
+</html>

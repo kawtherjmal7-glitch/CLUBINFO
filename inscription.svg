@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbcfe8"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="24" fill="url(#bg7)"/>
+  <circle cx="105" cy="95" r="38" fill="#ffffff" opacity="0.4"/>
+  <!-- Form card -->
+  <rect x="190" y="62" width="220" height="220" rx="20" fill="#ffffff"/>
+  <circle cx="300" cy="116" r="30" fill="#f472b6"/>
+  <circle cx="300" cy="108" r="10" fill="#ffffff"/>
+  <path d="M282 132 Q300 116 318 132" fill="#ffffff"/>
+  <rect x="220" y="164" width="160" height="14" rx="7" fill="#f3e8ff"/>
+  <rect x="220" y="190" width="160" height="14" rx="7" fill="#f3e8ff"/>
+  <rect x="220" y="216" width="120" height="14" rx="7" fill="#fce7f3"/>
+  <rect x="235" y="244" width="130" height="24" rx="12" fill="#a855f7"/>
+  <!-- Plus badge -->
+  <circle cx="408" cy="90" r="26" fill="#34d399" stroke="#ffffff" stroke-width="5"/>
+  <rect x="396" y="86" width="24" height="8" rx="4" fill="#ffffff"/>
+  <rect x="404" y="78" width="8" height="24" rx="4" fill="#ffffff"/>
+  <rect x="190" y="298" width="220" height="36" rx="18" fill="#ffffff" opacity="0.92"/>
+  <text x="300" y="322" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9333ea" text-anchor="middle">Inscription</text>
+</svg>
